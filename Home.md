@@ -6,4 +6,5 @@ The Following Things remain to be done:
 2. Creating people.html
 3. Updating the bottom bar
 4. Creating the News Feed (with a links section underneath it - with a link to zlib)
-
+5. Replace Scrolling Top Bar
+6. Remove link column discrepancy in BIO, PHY, MTH, CHM pages
